@@ -1,0 +1,18 @@
+{
+  "ordens_servico": [
+    {
+      "id": "OS-20260101-0001",
+      "cliente": "Carlos Eduardo (Exemplo)",
+      "veiculo": "Honda Fit 1.4 2008",
+      "placa": "ABC-1D23",
+      "data": "2026-12-01",
+      "status": "Pago",
+      "valor_total": 850.00,
+      "itens": [
+        "Troca de óleo 5W30 sintético (4L)",
+        "Filtro de óleo e filtro de ar",
+        "Revisão de pastilhas de freio dianteiras"
+      ]
+    }
+  ]
+}

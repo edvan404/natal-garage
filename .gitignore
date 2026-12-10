@@ -1,0 +1,15 @@
+# Bancos de dados reais e backups da oficina (NUNCA publicar)
+natal_garage_db.json
+NatalGarage-Backup-*.json
+*.db
+*.sqlite
+
+# Logs e arquivos temporários de execução
+server.log
+*.log
+_pycache_/
+*.pyc
+
+# Arquivos antigos e rascunhos locais
+_arquivo_antigo/
+natal-garage_v1.6*

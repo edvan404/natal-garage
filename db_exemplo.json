@@ -1,18 +1,40 @@
 {
-  "ordens_servico": [
+  "app": "Natal Garage",
+  "version": "1.7.1",
+  "updatedAt": "2026-12-10T03:00:00.000Z",
+  "clientMeta": {},
+  "records": [
     {
-      "id": "OS-20260101-0001",
-      "cliente": "Carlos Eduardo (Exemplo)",
-      "veiculo": "Honda Fit 1.4 2008",
-      "placa": "ABC-1D23",
-      "data": "2026-12-01",
-      "status": "Pago",
-      "valor_total": 850.00,
-      "itens": [
-        "Troca de óleo 5W30 sintético (4L)",
-        "Filtro de óleo e filtro de ar",
-        "Revisão de pastilhas de freio dianteiras"
-      ]
+      "id": "OS-1796882054574",
+      "osNumber": "OS #20261210-0001",
+      "createdAt": "2026-12-10T03:00:00.000Z",
+      "updatedAt": "2026-12-10T03:00:00.000Z",
+      "userEdited": true,
+      "placa": "ABC1D23",
+      "semPlaca": false,
+      "veiculoStatus": "Ativo",
+      "modelo": "Palio 1.0 2009",
+      "km": "187.989",
+      "cliente": "Cliente Exemplo",
+      "whatsapp": "11999999999",
+      "fiscal": null,
+      "checkins": [],
+      "vistoriados": [],
+      "sugestoes": [],
+      "dataExec": "2026-12-10",
+      "horaExec": "09:00",
+      "itens": [],
+      "maoObra": 150,
+      "totalPecas": 0,
+      "totalGeral": 150,
+      "pagamento": {
+        "status": "Pago",
+        "valorPago": 150,
+        "valorRestante": 0,
+        "obs": "PIX"
+      },
+      "obs": "Revisão básica e inspeção geral.",
+      "fotos": []
     }
   ]
 }
